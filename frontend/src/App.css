@@ -1,0 +1,302 @@
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  background: #faf9f6;
+}
+
+.sidebar {
+  width: 255px;
+  background: #fff;
+  border-right: 1px solid #eeeae2;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.brand-icon {
+  font-size: 30px;
+  background: #fff1e8;
+  padding: 10px;
+  border-radius: 13px;
+}
+
+.brand h2 {
+  font-size: 18px;
+  margin: 0;
+  color: #292820;
+}
+
+.brand span {
+  color: #99958b;
+  font-size: 12px;
+}
+
+.new-chat {
+  background: #ef713d;
+  border: none;
+  color: white;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 38px;
+}
+
+.sidebar-label {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  color: #aaa69c;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.sidebar-item {
+  padding: 13px 10px;
+  color: #68665d;
+  font-size: 13px;
+  border-radius: 9px;
+  margin-bottom: 5px;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #77746a;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.status-dot, .online span {
+  width: 8px;
+  height: 8px;
+  background: #36ae72;
+  border-radius: 50%;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.topbar {
+  height: 82px;
+  background: white;
+  border-bottom: 1px solid #eeeae2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 45px;
+}
+
+.topbar h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.topbar p {
+  color: #99958b;
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.online {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #37976a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.chat-area {
+  width: min(850px, 100%);
+  margin: auto;
+  padding: 30px 35px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.welcome {
+  text-align: center;
+  margin: 12px 0 25px;
+}
+
+.welcome-icon {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.welcome h1 {
+  font-size: 27px;
+  margin: 0 0 9px;
+}
+
+.welcome p {
+  font-size: 13px;
+  color: #89867d;
+  margin: 0;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 180px;
+  padding: 10px 2px;
+}
+
+.message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 17px 0;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.avatar, .user-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: #fff0e7;
+}
+
+.user-avatar {
+  background: #eeeae2;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.message-bubble {
+  max-width: 75%;
+  padding: 14px 17px;
+  background: white;
+  border: 1px solid #eeeae2;
+  border-radius: 4px 15px 15px 15px;
+  font-size: 13px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.user .message-bubble {
+  background: #ef713d;
+  color: white;
+  border: none;
+  border-radius: 15px 4px 15px 15px;
+}
+
+.typing {
+  color: #99958b;
+  font-style: italic;
+}
+
+.composer-section {
+  padding-top: 15px;
+}
+
+.suggestions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 13px;
+}
+
+.suggestions button {
+  background: white;
+  border: 1px solid #e9e4da;
+  color: #666258;
+  padding: 9px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.suggestions button:hover {
+  border-color: #ef713d;
+  color: #ef713d;
+}
+
+.composer {
+  display: flex;
+  gap: 10px;
+  background: white;
+  border: 1px solid #e9e4da;
+  padding: 9px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #25251f0a;
+}
+
+.composer input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 13px;
+  background: transparent;
+}
+
+.composer button {
+  border: none;
+  border-radius: 10px;
+  background: #ef713d;
+  color: white;
+  width: 43px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 19px;
+}
+
+.composer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.disclaimer {
+  color: #aaa69c;
+  text-align: center;
+  font-size: 10px;
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    display: none;
+  }
+
+  .topbar {
+    padding: 0 18px;
+  }
+
+  .chat-area {
+    padding: 20px 15px;
+  }
+
+  .welcome h1 {
+    font-size: 22px;
+  }
+
+  .message-bubble {
+    max-width: 85%;
+  }
+}
